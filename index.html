@@ -5,36 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
     <h1>Electricity Consumption Classifier</h1>
 
     <input type="text" id="Consumption" class="form-control" placeholder="type here">
-    <button class="btn btn-info" onclick="checkCon()"></button>
+    <button class="btn btn-info" onclick="checkCon()">Enter</button>
     
     <script>
         //checkCon
         function checkCon(){
 
-        var consumption = document.getElementByID("Consumption").value; 
+        var consumption = Number(document.getElementById("Consumption").value); 
         
-        if(isNaN(consumption) || consumption < 0 ){
+        if(isNaN(Consumption) || Consumption < 0 ){
            alert("Please input a valid number if you don't want someone to be under your bed tonight")
         }
-        else if (consumption < 101){
+        else if (Consumption < 101){
             alert("You are a Lifeline Electricity Consumer with a Discounted electricity rates...interesting");
         }
-        else if (consumption < 201){
+        else if (Consumption < 201){
             alert("You have a Low Electricity Consumption with a Normal residential rate, great job :)")
         }
-        else if (consumption < 301){
+        else if (Consumption < 301){
             alert("You have an Average Electricity Consumption with a Typical electricity usage. This could end either the good way or the bad way");
         }
-        else if (consumption < 501){
+        else if (Consumption < 501){
             alert("Oh, you have High Electricity Consumption with a Higher electricity usage....whoops")
         }
-        else if (consumption > 500){
+        else if (Consumption > 500){
             alert("Oh no, you have a Very High Consumption and you are a Heavy electricity user, looks like somebody's paying a big electricity bill soon (Not my problem though)")
         }
+    
     }
     </script>
 </body>
